@@ -1,7 +1,7 @@
 name: Update builds
 on:
   schedule:
-    - cron: "17 3 */2 * *"   # every 2 days
+    - cron: "17 3 * * *"   # every day
   workflow_dispatch:          # or press "Run workflow"
 permissions:
   contents: write
