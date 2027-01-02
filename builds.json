@@ -1,8 +1,33 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "builds": {
   "Warrior": {
    "Titan": [
+    [
+     "JohnSausage",
+     "Chayula's Grasp Titan - a PoE2 Build",
+     "https://pobb.in/ep80QtMs1xME"
+    ],
+    [
+     "Tuer",
+     "PoE2 Cyclone Worldcutter Titan",
+     "https://maxroll.gg/poe2/pob/jhbzvi02"
+    ],
+    [
+     "Jrad",
+     "Jrad's HCSSF Bear Titan | Perma-Stun any Boss! (PoE 2 Build Guide)",
+     "https://pobb.in/6RJM5vi0XlGW"
+    ],
+    [
+     "Primo Plays Poe",
+     "My Strongest Hardcore Build EVER? | PoE 2 1.0",
+     "https://pobb.in/QlxDjvhT_qMX"
+    ],
+    [
+     "Rudee",
+     "Path of Exile 2 | 1.0 - Sunder Titan",
+     "https://pobb.in/3dwqdUb8AQcy"
+    ],
     [
      "Agent Uzb",
      "Path of Exile 2 1.0 sunder titan (loreweawe/runic influx upd)",
@@ -77,34 +102,19 @@
      "P4RL3Y",
      "Rambo Wizard is Back – Machine Gun Titan [PoE 2]",
      "https://maxroll.gg/poe2/pob/k9c5o80j"
-    ],
-    [
-     "Bokor Guszti",
-     "POE2 1.0 Thunder Frog Titan quick build showcase T16 map 1Button Pure Fun",
-     "https://maxroll.gg/poe2/pob/1uen9902"
-    ],
-    [
-     "Jrad",
-     "PoE 2 Hardcore Solo Self-Found: Having The Beast For A Snack (Titan Bear)",
-     "https://pobb.in/YWMf4iCAeiF2"
-    ],
-    [
-     "Phoenix",
-     "Path of Exile 2 [1.0] Reap Titan is the New Meta! ",
-     "https://poe.ninja/poe2/pob/30021"
-    ],
-    [
-     "Maroje Pavlovic",
-     "(1.0) Shield Wall Titan VS Xesht, We That Are One",
-     "https://maxroll.gg/poe2/pob/1x4n3202"
-    ],
-    [
-     "Carnarius",
-     "[PoE 2 1.0] Warrior Has Never Been This Strong. The Behemoth Day 2 Update",
-     "https://poe.ninja/poe2/pob/2d3b5"
     ]
    ],
    "Warbringer": [
+    [
+     "Tom Jester",
+     "PoE2 1.0 Shield Wall Warbringer Day 1 Update",
+     "https://pobb.in/CeFgIjHKYBH3"
+    ],
+    [
+     "Tom Jester",
+     "Shield Wall Warbringer Final Update [Poe2 1.0 Conquerors of Wraeclast]",
+     "https://maxroll.gg/poe2/pob/c79vgj02"
+    ],
     [
      "Elegacy9",
      "Build is insane | Day 1 update on a 10 ex budget | Ancestral Warrior…",
@@ -163,6 +173,31 @@
    ],
    "Smith of Kitava": [
     [
+     "Tuer",
+     "PoE2 1.0 Earthshatter Sunder Smith is crazy now.",
+     "https://maxroll.gg/poe2/pob/9v3fwe02"
+    ],
+    [
+     "LuckOuts",
+     "Fire Flicker Smith DELETES T15 Bosses (My League Start) | PoE 2",
+     "https://pobb.in/s58FtVWaasSz"
+    ],
+    [
+     "Rudee",
+     "Path of Exile 2 | 1.0 - Shield Wall Smith of Kitava",
+     "https://pobb.in/m-8xcLEDdYII"
+    ],
+    [
+     "LuckOuts",
+     "Fire Flicker Smith 2.0 (Build Guide) | PoE 2",
+     "https://pobb.in/5APcGhn-zstF"
+    ],
+    [
+     "Tuer",
+     "PoE 2 - 1.0 Earthshatter Sunder Smith build explained",
+     "https://maxroll.gg/poe2/pob/zb45a80j"
+    ],
+    [
      "Volta's Grimoire",
      "Flicker Strike Is Back, and It's On Fire | Infernal Step Endgame…",
      "https://pob.codes/b/mC4KymD_9_R"
@@ -211,6 +246,11 @@
   },
   "Sorceress": {
    "Stormweaver": [
+    [
+     "ほほえみでぶ",
+     "PoE2 1.0 Stormweaver Adonia Spark",
+     "https://pobb.in/wldl9LXuBG1S"
+    ],
     [
      "koten",
      "[PoE2 1.0] Cast on Shock Comet - ignoring mana cost by new support!",
@@ -299,6 +339,11 @@
    ],
    "Chronomancer": [
     [
+     "bLut",
+     "ONLY 2 DIVINES?! Ice Nova Build - T15 Maps & Grand Expedition Showcase",
+     "https://pobb.in/6KWbQHc07nyu"
+    ],
+    [
      "林新益（Achaka）",
      "POE2 1.0 Eye of Winter Chronomancer test",
      "https://poe.ninja/poe2/pob/32298"
@@ -330,6 +375,11 @@
     ]
    ],
    "Disciple of Varashta": [
+    [
+     "Bigdaddy",
+     "New Ward Setup Overview! Spark/Comet Varashta - PoE 2 1.0",
+     "https://pobb.in/IHYTqrmf5v4o"
+    ],
     [
      "Bigdaddy",
      "Spark/Comet Varashta CoA/Spellslinger - Endgame and Starter Build…",
@@ -380,6 +430,81 @@
   "Witch": {
    "Infernalist": [
     [
+     "Coooleen",
+     "[PoE2 1.0] Shattered Moon is one of the best Uniques added in 1.0 as…",
+     "https://pobb.in/Y0CVNlmbtlIx"
+    ],
+    [
+     "CaptainSchnorresUncut",
+     "Its zealots again | Poe 2 1.0 | Minion Infernalist Chaos Zealots |…",
+     "https://pobb.in/cduWxBEQKQIJ"
+    ],
+    [
+     "Kurona Blade",
+     "POE 2 T15s Budget 5 div build casual noob",
+     "https://pobb.in/i2-0dBf0OAj1"
+    ],
+    [
+     "DB Builds",
+     "[POE2 1.0] MANA STACK INFERNALIST | CAST ON AILMENT WITH CRIT SETUP |…",
+     "https://pob.codes/b/y8qjLP1lEXe"
+    ],
+    [
+     "Jrad",
+     "Path of Exile 2: Easiest Beginner Build! Act 3 Infernalist HCSSF",
+     "https://pobb.in/yGhlB1o5WyFD"
+    ],
+    [
+     "Jrad",
+     "PoE 2: Easiest Beginner Minion Build - Part 2 (Act 2 HCSSF Guide)",
+     "https://pobb.in/W39uoKoJyr6R"
+    ],
+    [
+     "Lexyu",
+     "Flicker Warp Returns! 100% Cull Lightning Warp Infernalist Build…",
+     "https://pobb.in/LvI48Y6cuFv8"
+    ],
+    [
+     "Razorspin",
+     "PoE2 - Pyromantic Pact Infernalist - Tangmazu",
+     "https://pobb.in/TwlWi0M-Csvj"
+    ],
+    [
+     "Volta's Grimoire",
+     "The Build You Play by Walking | Storm Caster Infernalist Endgame…",
+     "https://pob.codes/b/V-QOXClV6nB"
+    ],
+    [
+     "POEBuildShowcase",
+     "1.0 Infernalist 0button Pinnacle bosses, Full Breach&Simu, T15…",
+     "https://pobb.in/2aWJSxv4JMg6"
+    ],
+    [
+     "PrimalShiny",
+     "Witch-Infernalist-StormCaster 3man 3xAbbys Tablets 0 buttons",
+     "https://pobb.in/KG-2alm3oPqt"
+    ],
+    [
+     "Razorspin",
+     "POE2 - Pyromantic Pact Infernalist - Manastacking Autobomber - T15",
+     "https://pobb.in/YtIwQK3bSXMW"
+    ],
+    [
+     "FIDISTI",
+     "PoE 2 1.0 Infernalist DEMON MAGUS Build — Endgame Update: Everything…",
+     "https://pobb.in/lY6FSOAfAVzx"
+    ],
+    [
+     "IHSAN",
+     "INFERNALIST ABYSSAL PACT Destroy Poe2 Endgame Full Build Guide -…",
+     "https://pobb.in/17aWRlx3fj4r"
+    ],
+    [
+     "KitavXIL",
+     "THIS \"RELEASE THE HOUNDS\" build CARRIED ME through the 1.0 PoE HC…",
+     "https://maxroll.gg/poe2/pob/je1iyu0j"
+    ],
+    [
      "Curtie",
      "PoE 2, 1.0 - DUO - Infernalist MoM ARC w/ Archmage + Pyromantic Pact…",
      "https://pobb.in/qelWzY9zHkNP"
@@ -403,84 +528,49 @@
      "hungry_boots",
      "PoE 2 Demon Magus + Demon Form CoW Witch Infernalist 1.0 League Starter",
      "https://pobb.in/mfQmlVR-w2kW"
-    ],
-    [
-     "hungry_boots",
-     "PoE 2 1.0 Demon Form Pyro Pact Witch Infernalist Warp Endgame +…",
-     "https://pobb.in/1ZI3bLZ3-Zcr"
-    ],
-    [
-     "Nera Eudrysias Sierra",
-     "POE 2 1.0 Infernalist Minions - Breaking into T15s",
-     "https://pobb.in/TaMjVa5epBMS"
-    ],
-    [
-     "AWetPuddle",
-     "[Poe2 1.0] Perma demonform without mana flask for Infernalist tornado",
-     "https://poe.ninja/poe2/pob/35793"
-    ],
-    [
-     "FunkehChicken",
-     "[Nerfed] Infernalist Martial Weapon LeagueStart? - Whirling Assault -…",
-     "https://poe.ninja/poe2/pob/2b88d"
-    ],
-    [
-     "FIDISTI",
-     "PoE 2 1.0 Infernalist – Demon Magus + Raging Spirits Are INSANE!",
-     "https://pobb.in/sj2jQ9x4Hwjv"
-    ],
-    [
-     "Full Moon Secret Club",
-     "[POE2] Storm Caster 0-Button Infernalist Build - ft. Demon Magus",
-     "https://poe.ninja/poe2/pob/34486"
-    ],
-    [
-     "Curtie",
-     "PoE 2, 1.0 - Infernalist MoM Plants w/ Archmage + Pyromantic Pact -…",
-     "https://pobb.in/wyxniiFFldqj"
-    ],
-    [
-     "Eldritch 4K Retro Games",
-     "[1.0] Secret Ascendancy Class Fire Monk, Acolyte of Beidat!, Witch…",
-     "https://poe.ninja/poe2/pob/35ea4"
-    ],
-    [
-     "Path of Dan",
-     "The Most Broken Reverie Build in POE2 1.0 | Fireball Infernalist…",
-     "https://pobb.in/MD64G0k5p0yT"
-    ],
-    [
-     "Pixel Aptitude",
-     "CRAZY Fireball Demon Witch — INSANE Inferno Mayhem | Path of Exile 2…",
-     "https://poe.ninja/poe2/pob/3588c"
-    ],
-    [
-     "Iva Markova",
-     "PoE 2 1.0 Imminent Doom Infernalist - NEW Insane Mana Stack 1 BUTTON…",
-     "https://poe.ninja/poe2/pob/3111a"
-    ],
-    [
-     "snipzinha",
-     "Infernalist Elemental Weakness Build! - T16 Mapping 200% Deli 6MAN",
-     "https://pobb.in/00tTx42nv3xL"
-    ],
-    [
-     "PrimalShiny",
-     "Witch Infernalist Elemental Weakness- 3x Abbys Tablets Juiced",
-     "https://pobb.in/K_2pDL71gNvR"
-    ],
-    [
-     "snipzinha",
-     "Infernalist Elemental Weakness Build! - T16 Mapping 200% Deli",
-     "https://pobb.in/AGdk8v5USdpz"
-    ],
-    [
-     "Jrad",
-     "Lumerius in Hardcore SSF?! Infernalist is Overpowered in PoE 2",
-     "https://pobb.in/B4jTZQuBeJ5P"
     ]
    ],
    "Blood Mage": [
+    [
+     "IBoilerUp",
+     "Liminal Coil Blood Mage Build Guide - Path of Exile 2 1.0",
+     "https://pobb.in/SVRzlQam4gx5"
+    ],
+    [
+     "Odeon",
+     "Poe 2 : ED Living Bomb vs Arbiters",
+     "https://pobb.in/J2rprAM1d0AC"
+    ],
+    [
+     "TheExiledCultivator",
+     "Path Of Exile 2 1.0 Screamcatcher Exsanguinate BloodMage Final…",
+     "https://pob.codes/b/OaqSU5DLeBu"
+    ],
+    [
+     "pluc sab",
+     "Blood Mage Exsanguinate 1.0",
+     "https://pobb.in/Iry0RaTU9qO1"
+    ],
+    [
+     "Seared",
+     "Path of Exile 2 - 1.0 Exsanguinate Post-Campaign Build Guide",
+     "https://pobb.in/oXorp7Lan6Dj"
+    ],
+    [
+     "TheExiledCultivator",
+     "Path Of Exile 2 1.0 FireBall BloodMage EndGame Build",
+     "https://pob.codes/b/uQS3lYAriOe"
+    ],
+    [
+     "TheExiledCultivator",
+     "Path Of Exile 2 1.0 FrostBolt BloodMage EndGame Build",
+     "https://pob.codes/b/pkH7ukvWZjJ"
+    ],
+    [
+     "PrimalShiny",
+     "Witch-BloodMage Elemental Weakness 1 button build- 3x Abbys…",
+     "https://pobb.in/gwpqPqC01pKg"
+    ],
     [
      "Artborne",
      "Blood Mage Endgame Progression Guide | Path of Exile 2",
@@ -540,19 +630,19 @@
      "Untarnished",
      "This TOAD Build DESTROYS Juiced Endgame Content! | PoE 2",
      "https://pobb.in/85YW-5Bv6qM0"
-    ],
-    [
-     "Kankar",
-     "[1.0.0] How I Farmed a Headhunter... With Exsanguinate? | Path of…",
-     "https://pobb.in/zVtl92NsLp_D"
-    ],
-    [
-     "KODED",
-     "Exsanguinate is Starting to Ramp ! | Path of Exile 1.0",
-     "https://poe.ninja/poe2/pob/2dfa1"
     ]
    ],
    "Lich": [
+    [
+     "Iury Maia",
+     "LICHGUN, LastLament build for 1.0 Path of exile 2, UPDATED 1.0",
+     "https://pobb.in/g1IS1wiiJNx-"
+    ],
+    [
+     "Iury Maia",
+     "LICHGUN, LastLament build for 1.0 Path of exile 2, This build is…",
+     "https://pobb.in/MeNTZjnkcTBD"
+    ],
     [
      "Lexyu",
      "Flameblast One-Shots Bosses! CoEA Ice Nova Build Guide Update - PoE2…",
@@ -601,6 +691,11 @@
    ],
    "Abyssal Lich": [
     [
+     "TALLA_RELLIK",
+     "My Final Update For Abysall Lich Plants- Path of Exile 1.0 Launch",
+     "https://pobb.in/0tzlavLAfryi"
+    ],
+    [
      "ILostyyy - Ascend",
      "[PoE2 1.0] Shattered Moon - Having Fun with Sands of Time [700 MOONS…",
      "https://pobb.in/7XCE_X5iWRta"
@@ -629,6 +724,21 @@
   },
   "Ranger": {
    "Deadeye": [
+    [
+     "Stripy",
+     "POE 2 – ICE SHOT + STORMCALLER ARROW BUILD UPDATE!",
+     "https://maxroll.gg/poe2/pob/adjgqz0j"
+    ],
+    [
+     "Baronoke",
+     "Ice Shot Deadeye | Lumerius (Act 5 Boss) - Path of Exile 2 (1.0)",
+     "https://pobb.in/YCtyL0omWSWP"
+    ],
+    [
+     "Baronoke",
+     "Ice Shot Deadeye | Breach Farming (T15 Map) - Path of Exile 2 (1.0)",
+     "https://pobb.in/IxMNl58gh-yR"
+    ],
     [
      "hirahira",
      "[PoE2] Ice Shot Deadeye - High Budget Endgame Setup [1.0]",
@@ -686,6 +796,11 @@
     ]
    ],
    "Pathfinder": [
+    [
+     "ogar",
+     "fire trap pathfinder 1.0 poe2",
+     "https://pobb.in/P7lgDCWWGiSg"
+    ],
     [
      "Basedard",
      "POE2 ~ Full Screen Full Speed Pathfinder Cyclone ~ gameplay only",
@@ -751,6 +866,16 @@
   "Huntress": {
    "Amazon": [
     [
+     "Tom Jester",
+     "10 Million DPS And Counting - Amazon Accuracy Stacker [PoE2 1.0…",
+     "https://maxroll.gg/poe2/pob/14bexp02"
+    ],
+    [
+     "Tom Jester",
+     "Better Defences and More Damage - Amazon Accuracy Stacker [PoE2 1.0…",
+     "https://maxroll.gg/poe2/pob/d75e7o0e"
+    ],
+    [
      "Ragnivar",
      "PoE2 1.0 Cyclone Amazon Build Guide | Budget Setup to Endgame Upgrades",
      "https://pobb.in/IhCKqwoiaxxe"
@@ -767,6 +892,21 @@
     ]
    ],
    "Ritualist": [
+    [
+     "The Mages Corner",
+     "PoE2 1.0 – Wildwood Persistence: Freeze & Bleed Ritualist",
+     "https://maxroll.gg/poe2/pob/diabsi0j"
+    ],
+    [
+     "JEN",
+     "0 Buttons, Just Sprint! Queen's Procession + Gloomform Ritualist…",
+     "https://poe2db.tw/pob/cwufcudBgw"
+    ],
+    [
+     "PrimalShiny",
+     "Huntres-Ritualist 179%IR Full Party 3x Abbys Tablets Effectivnes",
+     "https://pobb.in/4F7Zvquo0eC5"
+    ],
     [
      "Blekota2k",
      "Gloomform Ritualist - Path of Exile 2 - 1.0 Conquerors of Wraeclast",
@@ -855,6 +995,21 @@
    ],
    "Spirit Walker": [
     [
+     "X (x.youtube.official)",
+     "One Button Build ลิงจั๊กๆ Daddy Monkey Spirit Walker 30+ Companions &…",
+     "https://pobb.in/TYZQLee1zWS4"
+    ],
+    [
+     "Doc (drdesumilde)",
+     "Spirit Walking Simulator - Map Showcase",
+     "https://pobb.in/KGz_ED4_-QiG"
+    ],
+    [
+     "Jrad",
+     "HCSSF Build Update: Casually One-Shotting Pinnacle Bosses / Spirit…",
+     "https://pobb.in/VKzBsRuQksiY"
+    ],
+    [
      "Jrad",
      "J-Rad vs. The Bodach (HCSSF): Survive or Reroll | PoE 2 Spirit Walker",
      "https://pobb.in/vRzLVjpiFdTc"
@@ -919,6 +1074,11 @@
   "Mercenary": {
    "Witchhunter": [
     [
+     "Francis Ape",
+     "PoE2[1.0] Permafrost Bolts Ice Fragments Witchhunter is OP! | 200%…",
+     "https://pobb.in/RNF7hl6mgzeO"
+    ],
+    [
      "Bigdaddy",
      "Mercenary Crossbow Day 1 Build Diary - Galvanic Rounds Leveling Setup…",
      "https://pobb.in/w3OGQcz9G3X9"
@@ -945,6 +1105,21 @@
     ]
    ],
    "Gemling Legionnaire": [
+    [
+     "Dreadfully Civil",
+     "Forget Lich! Essence Drain Contagion Gemling Build Guide | PoE 2 1.0",
+     "https://pobb.in/hRtYi5zOahes"
+    ],
+    [
+     "Tuer",
+     "PoE2 1.0 Cyclone Worldcutter Gemling showcase; the cyclone dream",
+     "https://maxroll.gg/poe2/pob/nnhd740j"
+    ],
+    [
+     "GamingGix",
+     "Incendiary Shot/Oil Grenade - abyss/ritual/exp",
+     "https://maxroll.gg/poe2/pob/xq287g0e"
+    ],
     [
      "neoCrown Gaming",
      "POE2 [1.01] - Mortar Cannon Gemling vs Sevira, Sovereign of Silas",
@@ -1029,24 +1204,19 @@
      "mbXtreme",
      "[PATH OF EXILE 2 – 1.0] – X-BOW CHAOS IGNITE GEMLING – DAY 01 UPDATE!",
      "https://pobb.in/iksxMW6I_YKb"
-    ],
-    [
-     "Volta's Grimoire",
-     "The #1 Build of Top Players Starts With Oil | Gemling Endgame (PoE2 1.0)",
-     "https://pob.codes/b/cH-1_57QNl4"
-    ],
-    [
-     "BranBranNut",
-     "GGG forgot to NERF THIS | PoE 2 Day 7 FINAL UPDATE Oil Grenade +…",
-     "https://pobb.in/lzGCGwMfdEYg"
-    ],
-    [
-     "The Iron Warden",
-     "The Fastest Budget Leveling Build in Wraeclast | PoE2",
-     "https://poe.ninja/poe2/pob/30bea"
     ]
    ],
    "Tactician": [
+    [
+     "Alison Delvechio",
+     "[Mageblood] Glacial Lance Banner Stacker - Tactician [1.0]",
+     "https://pobb.in/ukiRp0VYw_u2"
+    ],
+    [
+     "Stallix",
+     "Path of Exile 2 - Glacial Lance - Expedition Showcase - Selling for…",
+     "https://pobb.in/mlHT_94lWUx_"
+    ],
     [
      "Chem",
      "Bosses MELT in One Freeze?! Permafrost Bolts / Fragmentation Rounds…",
@@ -1104,104 +1274,104 @@
    ],
    "Acolyte of Chayula": [
     [
-     "m0rph",
-     "PoE2: Acolyte of Chayula Low Life Daggers",
-     "https://poe.ninja/poe2/pob/2fe01"
+     "CloudTailPoe",
+     "OP Doedre's Undoing CI Chayula Build Guide – All Content Viable (No…",
+     "https://pobb.in/f8qUwBsx5UxE"
     ],
     [
-     "INEDEVKA",
-     "Frog Chayula 14M DMG – Doedre's Undoing Toad Build | PoE 2 1.0",
-     "https://pobb.in/BowtVurz8tvA"
+     "Wurps",
+     "Freeze flicker strike is incredible in PoE2 1.0 - Oro's Sacrifice +…",
+     "https://pobb.in/uEeNBg2mET-r"
     ],
     [
-     "mbXtreme",
-     "[PATH OF EXILE 2 – 1.0] – I’M IN LOVE WITH THIS BUILD – ELEMENTAL…",
-     "https://pobb.in/81tO2QDbP6O_"
+     "Atsuna Kakurasaka",
+     "[PoE2 1.0] Chayula Decay Stacker 128% Rarity",
+     "https://pobb.in/XUFOl_nvjTfI"
     ],
     [
-     "Dante00151 Gaming",
-     "POE 2 1.0 Elemental Discharge Autobomber Acolyte of Chayula Guide",
-     "https://pobb.in/aBY2I3zk9lQu"
+     "a",
+     "POE2 1.0 Ice Shot Acolyte of Chayula Expedition(Check description)",
+     "https://maxroll.gg/poe2/pob/9u3uxq0j"
     ],
     [
-     "Korihor",
-     "Acolyte of Chayula Decay Drain Tank End Game Build Video. - PoE 2 1.0.",
-     "https://poe.ninja/poe2/pob/30638"
+     "Gabirivels",
+     "CI Ice Shot (Remnant effect stacker) - Chayula - POE 2 1.0",
+     "https://pob.codes/b/yaWc6a5H6Eo"
     ],
     [
-     "Nerotox",
-     "Acolyte of Chayula Eviscerate Build Overview | PoE 2 1.0",
-     "https://pobb.in/OZ6T0fihX8tt"
+     "HIddenLeafHunter",
+     "Path Of Exile 2 Ice Shot Chayula Abyss",
+     "https://pobb.in/P2D2lWBM1l3e"
     ],
     [
-     "jungroan",
-     "Quadruple Autobomber Chayula - My 1.0 Temporalis Build [Path of Exile 2]",
-     "https://pobb.in/p8CwVvfQNMgH"
+     "Fraegorn",
+     "POE 2 LIONEYE'S GLARE FREE TRIPLE DAMAGE",
+     "https://pob.codes/b/_P3THh5wNnr"
+    ],
+    [
+     "Joker Khrono",
+     "I Rerolled Off Daggers... Ice Shot Chonk 1.0 League Update",
+     "https://maxroll.gg/poe2/pob/8f4n4102"
+    ],
+    [
+     "Bula",
+     "From Zero to Hero - WHIRLING ASSAULT/ICE STRIKE CHAYULA - Part 1 [PoE…",
+     "https://pobb.in/Y49NzDosCS1O"
+    ],
+    [
+     "Lucio",
+     "Path of Exile 2 Elemental Weakness",
+     "https://pobb.in/PVmLkvjKEr6C"
+    ],
+    [
+     "snipzinha",
+     "Chayula Flicker Infernal Step Build! Mapping T16 Irradiated",
+     "https://pobb.in/S2l4DSaop_PV"
+    ],
+    [
+     "Desmo Saze",
+     "This saved my league start after a couple hours - PoE2 1.0 Conquerors…",
+     "https://pobb.in/x7-r7ta1oua6"
+    ],
+    [
+     "TheMehmetBozlak",
+     "[1.0] Lightning (Chaos) Spear Build | Acolyte of Chayula | Conquerors…",
+     "https://pobb.in/uyuYkMczK1_1"
+    ],
+    [
+     "ケン",
+     "POE2 1.0 Perfect Draw-Makoto Acolyte of Chayula Build Guide",
+     "https://maxroll.gg/poe2/pob/dn7gyt0j"
+    ],
+    [
+     "Malagant",
+     "Poisonburst Arrow Chayula Day 1 Recap - Gameplay, Progress & Build…",
+     "https://poe2db.tw/pob/WFt6iwZhez"
     ],
     [
      "TovaDough",
-     "PoE 2 1.0 - Day 1 update - Powertreads Falling Thunder Chayula -…",
-     "https://pobb.in/aTNbHWZajeG0"
+     "PoE 2 1.0 - Chayula Poison Bow - HCSSF - Clear full game on 1c weapon",
+     "https://pobb.in/m2w1LEb4-Q_f"
     ],
     [
-     "Esteves",
-     "(DEAD) Day 1 Full Party Carry | Shield Wall Chayula – Trial of the…",
-     "https://pobb.in/72xa3O4_zfQ1"
+     "CaptainSchnorresUncut",
+     "Righteous Fire finally in PoE 2! | PoE 2 1.0 | Radiance Grief Chalupa…",
+     "https://pobb.in/mUaWiJe2ZgJ8"
     ],
     [
-     "Master Jedi Skyewalker",
-     "Remnant Horde | PoE 2 1.0 Minion Build Guide",
-     "https://pobb.in/XMWlJapmhsaB"
+     "Dreadfully Civil",
+     "Shield Wall That Detonates ITSELF! | Acolyte of Chayula Build Guide |…",
+     "https://pobb.in/13gf0g4U4HoV"
     ],
     [
-     "Tenosyn",
-     "Blue Flame Mana Stack Chonk",
-     "https://pobb.in/WzIhWJZRN_sR"
+     "phdflopper",
+     "[POE 2 1.0] Viper Strike Acolyte of Chayula T15 Map Clear",
+     "https://pobb.in/aFyQL4s_PeVZ"
     ],
     [
-     "SlayerWins",
-     "POE2 1.0 Mjolner Madness OFF META BUILD GUIDE",
-     "https://poe.ninja/poe2/pob/362e2"
-    ],
-    [
-     "The f1rstborn",
-     "[1.0] The Protomolecule Tamer | Wardbound Minions | Day 1 Diary",
-     "https://pobb.in/0-O4uto9THlG"
-    ],
-    [
-     "FastAF ⚡",
-     "Non-Crit Whirling Assault dealing GIGA DAMAGE! Spin2Win + Chaos…",
-     "https://pobb.in/ZIqtJD9BRFww"
-    ],
-    [
-     "FastAF ⚡",
-     "S-Tier Shotgun BURST DPS | Explosive Chayula Blades destroys all…",
-     "https://pobb.in/kvlZam1QxB5M"
-    ],
-    [
-     "djdjuro89",
-     "POE 2 - 1.O Acolyte of Chayula - Decay Armour Explosion build final…",
-     "https://pobb.in/j1gsCnYbnQdK"
-    ],
-    [
-     "Korihor",
-     "Acolyte of Chayula is OP! - CHEAP Decay Stacker Starter. PoE2 1.0",
-     "https://poe.ninja/poe2/pob/2e317"
-    ],
-    [
-     "SlayerWins",
-     "POE2 1.0 Herald of Chayula is Insane | Life Stack Bleed Ignite Chonk",
-     "https://poe.ninja/poe2/pob/2e66b"
-    ],
-    [
-     "Volta's Grimoire",
-     "3,441 Monks Use This 18-Damage Dagger | Decay Chayula Endgame (PoE2 1.0)",
-     "https://pob.codes/b/3tUjGZzjjgq"
-    ],
-    [
-     "Kaapa Dogre",
-     "POE 2 1.0 HERALD OF CHAYULA Extra tanky Armour/ES Endgame Bosses &…",
-     "https://pobb.in/IUZqKlHoPquL"
+     "IAmTheGooseThatHonks",
+     "Acolyte of chayula Viper strike Viper bite. Poe2, 1.0 triple tablet…",
+     "https://pobb.in/q_EzLGzt-BJL"
     ]
    ],
    "Martial Artist": [
@@ -1269,6 +1439,11 @@
   },
   "Druid": {
    "Shaman": [
+    [
+     "GioSh",
+     "Eviscerate Rage stacking Abyssus Shaman Poe 1.0",
+     "https://pobb.in/yI-2gpDK6rmh"
+    ],
     [
      "ExFluent",
      "Radiance Shaman Is the Comfiest Build I've Ever Played | PoE2 1.0",
@@ -1363,14 +1538,24 @@
      "Mathilification",
      "The RF of PoE 2 Is Melting Endgame Even Easier Than The Campaign -…",
      "https://pobb.in/3FiAr3RIUM4S"
-    ],
-    [
-     "piggman",
-     "The FrostFlame Radiant Grief Druid - PoE 2 Build Guide",
-     "https://pobb.in/PAkPCPQUWlzX"
     ]
    ],
    "Oracle": [
+    [
+     "Doc (drdesumilde)",
+     "Trial of Chaos - Full Run - Spectres PoE 2",
+     "https://pobb.in/vH8808A--qRM"
+    ],
+    [
+     "shonya",
+     "[1.0] Wolf vs A6 Beast",
+     "https://pobb.in/H5bcUhyv5QQH"
+    ],
+    [
+     "Patrik3791",
+     "[PoE2 1.0.1] Bone Cage - Spell Totem is here!!!",
+     "https://maxroll.gg/poe2/pob/r07jhq0e"
+    ],
     [
      "TuskDeluxe",
      "Sands of Time + Shattered Moon Showcace | Oracle WIP Build POE2",
